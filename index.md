@@ -10,9 +10,9 @@ series: Trinitatiszeit 2026
 summary: "Müde Menschen kennt Jesus. Menschen mit Sorgen. Menschen, die zu viel tragen. Aber bevor er zur Ruhe einlädt, spricht er von Gott. Vielleicht beginnt die Entlastung genau dort: bei der Entdeckung eines Gottes, der kein Antreiber ist."
 source: pfarrplaner
 source_id: "321@planer.pfarr.tools"
-cover: cover.jpg
+cover: ruhe.jpg
 cover_alt: "Titelbild zur Predigt \"Ruhe\"."
-audio: audio.mp3
+audio: ruhe.mp3
 audio_duration: "11:24"
 listed: true
 index: true
